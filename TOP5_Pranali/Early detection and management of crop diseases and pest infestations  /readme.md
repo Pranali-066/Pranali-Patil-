@@ -9,7 +9,7 @@ Department:Department of Skills, Employment, Entrepreneurship and Innovation
 Category: Software  
 theme: Agriculture, FoodTech & Rural Development
 
-📌 Problem Statement
+1.Problem Statement
 
 Farmers often recognize crop diseases or pest infestations only after visible damage has already spread. Extension staff may have to cover large geographical areas, while laboratory diagnosis and expert advice may not be immediately available.
 
@@ -27,7 +27,7 @@ The challenge is to provide **timely, reliable and locally relevant detection, f
 
 ---
 
-🚨 Actual Problem
+2. Actual Problem
 
 The main problem is that crop diseases and pests are often detected **after significant damage has already occurred**.
 
@@ -42,7 +42,7 @@ Farmers may also face:
 
 Therefore, an intelligent system is needed that can provide **early warnings and actionable crop-health information at the farm level**.
 
----
+
 
 💡 Proposed Solution
  CropShield AI
@@ -88,6 +88,7 @@ Management Advisory
 Farmer / Extension Worker
         ↓
 Follow-up Monitoring
+
 ⭐ Key Features
 1. 📷 Image-Based Disease Detection
 
@@ -104,6 +105,7 @@ AI Model
 Possible Disease / Pest
     ↓
 Confidence Score
+
 2. 🐛 Pest-Trap and Sensor Integration
 
 The system can support:
@@ -303,39 +305,7 @@ Early Warning
 
 This provides more contextual information for crop-health decision support.
 
-🏗️ System Architecture
-                    ┌──────────────────┐
-                    │     FARMER       │
-                    └────────┬─────────┘
-                             ↓
-                Crop Image + Field Data
-                             ↓
-                  ┌──────────────────┐
-                  │ Data Preprocessing│
-                  └────────┬─────────┘
-                           ↓
-             ┌─────────────┴─────────────┐
-             ↓                           ↓
-    ┌─────────────────┐       ┌──────────────────┐
-    │ Computer Vision │       │ Risk Prediction  │
-    │     Model       │       │      Model       │
-    └────────┬────────┘       └────────┬─────────┘
-             ↓                         ↓
-             └────────────┬────────────┘
-                          ↓
-                 ┌─────────────────┐
-                 │ AI Decision     │
-                 │ Engine          │
-                 └────────┬────────┘
-                          ↓
-                Disease / Risk Result
-                          ↓
-          ┌───────────────┼────────────────┐
-          ↓               ↓                ↓
-       Farmer          Expert          Government
-       Advisory       Validation        Dashboard
-                          ↓
-                    Risk Mapping
+
 📊 Dataset
 
 The prototype can use suitable publicly available and legally accessible datasets.
