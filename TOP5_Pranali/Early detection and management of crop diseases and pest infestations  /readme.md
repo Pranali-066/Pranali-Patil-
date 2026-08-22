@@ -343,19 +343,17 @@ Maps	Leaflet / OpenStreetMap
 Deployment	Docker / Cloud
 📁 Suggested Project Structure
 CropShield-AI/
-│
-├── README.md
-│
-├── frontend/
-├── backend/
-├── ml/
-├── data/
-├── database/
-├── notebooks/
-├── docs/
-│
-├── requirements.txt
-└── .gitignore
+README.md
+frontend/
+backend/
+ml/
+data/
+database/
+notebooks/
+docs/
+requirements.txt
+.gitignore
+
 🎯 Expected Outcomes
 
 The solution aims to provide:
